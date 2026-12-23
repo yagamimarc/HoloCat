@@ -1,0 +1,4 @@
+platformio.ini -text
+*.h text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
